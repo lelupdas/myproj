@@ -1,2 +1,3 @@
-#!/bin/bash
-echo "Welcome to bash shell script via  Github VCS"
+#!/user/bin/python3
+print ("Welcome to python learning with new swastik user")
+
